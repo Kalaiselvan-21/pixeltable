@@ -67,7 +67,7 @@ dependencies = [
     "pymupdf>=1.24.1",
     "ftfy>=6.2.0",
     "pydantic>=2.7.4",
-    "pyarrow>=19",
+    "pyarrow>=25.0.1",
     "pixeltable-pgserver==0.4.0",
     "tzlocal>=5.0",
 ]
